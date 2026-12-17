@@ -9,13 +9,13 @@ notes — an original inspired-by interpretation, not a proprietary formula.
 One small 20 g bottle, every ingredient weighed in grams at a kitchen table:
 
 > Libre-Inspired Kitchen Perfume (20g bottle, original interpretation)
-> Top: lavender, mandarin, blackcurrant, petitgrain. Heart: lavender, orange blossom, jasmine. Base: musk, vanilla, cedar, ambergris.
-> Weigh (g): perfumer's alcohol 16.40; lavender oil 0.70; mandarin oil 0.30; blackcurrant accord 0.15; petitgrain oil 0.25; orange blossom accord 0.45; jasmine accord 0.40; musk accord 0.55; vanilla accord 0.35; cedarwood oil 0.20; ambergris accord (ambroxan) 0.25. Total 20.00g (18% fragrance).
-> Mix: add accords/oils to alcohol in a glass bottle, cap, shake 30 seconds. Macerate dark and cool 2 weeks, shaking daily the first week; rest 2 days, then spray.
+> Weigh (g) — top: lavender oil 0.70, mandarin oil 0.30, blackcurrant accord 0.15, petitgrain oil 0.25; heart: lavender (same oil, bridging top), orange blossom accord 0.45, jasmine accord 0.40; base: musk accord 0.55, vanilla accord 0.35, cedarwood oil 0.20, ambergris accord (ambroxan) 0.25; plus perfumer's alcohol 16.40. Total 20.00g (18% fragrance; 'accord' = premixed blend).
+> Mix: on a 0.01g scale, add base, heart, then top to a glass bottle, pour in the alcohol, cap, shake 30 seconds. Let it mature (macerate) dark and cool 2 weeks, shaking daily the first week; rest 2 days, then spray.
 > Patch-test on inner elbow; wait 24h before wearing.
 
-Gram-sum verification: 16.40 + 0.70 + 0.30 + 0.15 + 0.25 + 0.45 + 0.40 +
-0.55 + 0.35 + 0.20 + 0.25 = 20.00 g, exactly the stated bottle total
+Gram-sum verification (in entry order — top, heart, base, alcohol):
+0.70 + 0.30 + 0.15 + 0.25 + 0.45 + 0.40 + 0.55 + 0.35 + 0.20 + 0.25 +
+16.40 = 20.00 g, exactly the stated bottle total
 (3.60 g fragrance = 18% in perfumer's alcohol). `main.py` encodes this as
 an assert, along with the 1–800 character UTF-8 gate, and fails loudly if
 either check breaks.
